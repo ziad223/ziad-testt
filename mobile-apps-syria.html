@@ -33,6 +33,10 @@
     <meta name="revisit-after" content="1 days" />
     <meta name="theme-color" content="#000000" />
     <link rel="canonical" href="https://963ad.net/mobile-apps-syria.html" />
+    <link rel="alternate" hreflang="ar-SY" href="https://963ad.net/mobile-apps-syria.html" />
+    <link rel="alternate" hreflang="ar" href="https://963ad.net/mobile-apps-syria.html" />
+    <link rel="alternate" hreflang="x-default" href="https://963ad.net/mobile-apps-syria.html" />
+    <link rel="manifest" href="/site.webmanifest" />
 
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
@@ -48,7 +52,7 @@
       property="og:description"
       content="شركة 963AD لبرمجة تطبيقات الأندرويد والآيفون في سوريا. نحول فكرتك إلى تطبيق احترافي، سريع، ومتاح على جوجل بلاي وآب ستور."
     />
-    <meta property="og:image" content="https://963ad.net/images/logo.png" />
+    <meta property="og:image" content="https://963ad.net/images/og-cover.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta
@@ -72,7 +76,7 @@
       name="twitter:description"
       content="شركة 963AD لبرمجة تطبيقات الأندرويد والآيفون في سوريا. نحول فكرتك إلى تطبيق احترافي، سريع، ومتاح على جوجل بلاي وآب ستور."
     />
-    <meta name="twitter:image" content="https://963ad.net/images/logo.png" />
+    <meta name="twitter:image" content="https://963ad.net/images/og-cover.jpg" />
 
     <!-- JSON-LD Structured Data for Google Rich Snippets & SERP Dominance -->
     <script type="application/ld+json">
@@ -165,8 +169,6 @@
     <link rel="dns-prefetch" href="https://wa.me" />
 
     <!-- Google Fonts: Cairo & Inter with Display Swap -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       rel="stylesheet"
       href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap"
@@ -198,6 +200,8 @@
       content="bvZGVmd1wlSwtwIrirwTqWszpecqQHsejsscDXD_Cag"
     />
 
+    <!-- Preload Core CSS for Optimal Core Web Vitals -->
+    <link rel="preload" as="style" href="tailwind.min.css" />
     <!-- Precompiled Tailwind CSS (Ultra-Fast 35KB, No Main-Thread JIT) -->
     <link rel="stylesheet" href="tailwind.min.css" />
 
@@ -205,7 +209,14 @@
     <link
       rel="stylesheet"
       href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+      media="print"
+      onload="this.media = 'all'"
     />
+    <noscript
+      ><link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    /></noscript>
   </head>
 
   <body
@@ -242,7 +253,7 @@
       </a>
     </aside>
 
-    <!-- HEADER / NAVIGATION BAR (Exact Squarespace Header) -->
+    <!-- HEADER / NAVIGATION BAR (Header Navigation Bar) -->
     <header class="fixed top-0 left-0 right-0 z-50 glass-header">
       <div
         class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between"
@@ -259,6 +270,7 @@
             width="60"
             height="52"
             decoding="async"
+            fetchpriority="high"
             class="h-12 sm:h-14 w-auto object-contain transition duration-200 group-hover:scale-105"
           />
           <span
@@ -1813,7 +1825,7 @@
           <h2
             class="text-3xl sm:text-5xl font-extrabold text-white tracking-tight mb-20 font-cairo"
             data-ar="انضم إلى الملايين من رواد الأعمال الذين يديرون أعمالهم على 963AD"
-            data-en="Join millions of entrepreneurs who run their business on Squarespace"
+            data-en="Join millions of entrepreneurs who grow their business with 963AD"
           >
             انضم إلى الملايين من رواد الأعمال الذين يديرون أعمالهم على 963AD
           </h2>
@@ -1957,7 +1969,7 @@
                   alt="حجز دومينات واستضافة SEO سريعة في سوريا - 963AD"
                   loading="lazy"
                   class="w-full h-full object-cover"
-              /></picture>
+               decoding="async" width="380" height="450" /></picture>
               <div
                 class="absolute inset-0 bg-gradient-to-t from-black via-black/70 to-transparent"
               ></div>
@@ -2009,7 +2021,7 @@
                   alt="تصميم متاجر إلكترونية احترافية في سوريا ودمشق - 963AD"
                   loading="lazy"
                   class="w-full h-full object-cover"
-              /></picture>
+               decoding="async" width="380" height="450" /></picture>
               <div
                 class="absolute inset-0 bg-gradient-to-t from-black via-black/70 to-transparent"
               ></div>
@@ -2060,7 +2072,7 @@
                   alt="تصميم مواقع الشركات والخدمات في دمشق وسوريا - 963AD"
                   loading="lazy"
                   class="w-full h-full object-cover"
-              /></picture>
+               decoding="async" width="380" height="450" /></picture>
               <div
                 class="absolute inset-0 bg-gradient-to-t from-black via-black/70 to-transparent"
               ></div>
@@ -2111,7 +2123,7 @@
                   alt="برمجة تطبيقات الجوال وتطبيقات الحجوزات سوريا - 963AD"
                   loading="lazy"
                   class="w-full h-full object-cover"
-              /></picture>
+               decoding="async" width="380" height="450" /></picture>
               <div
                 class="absolute inset-0 bg-gradient-to-t from-black via-black/70 to-transparent"
               ></div>
@@ -2194,7 +2206,7 @@
                     alt="تصميم موقع وتطبيق Nineveh Auto Go - شركة 963AD تصميم مواقع في سوريا"
                     loading="lazy"
                     class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-                /></picture>
+                 decoding="async" width="380" height="240" /></picture>
                 <div
                   class="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition duration-300"
                 ></div>
@@ -2258,7 +2270,7 @@
                     alt="برمجة متجر إلكتروني Hajatna - أفضل شركة برمجة في سوريا 963AD"
                     loading="lazy"
                     class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-                /></picture>
+                 decoding="async" width="380" height="240" /></picture>
                 <div
                   class="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition duration-300"
                 ></div>
@@ -2322,7 +2334,7 @@
                     alt="تصميم موقع شركة تسويق Support AD - 963AD دمشق سوريا"
                     loading="lazy"
                     class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-                /></picture>
+                 decoding="async" width="380" height="240" /></picture>
                 <div
                   class="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition duration-300"
                 ></div>
@@ -2387,7 +2399,7 @@
                     alt="موقع مقاولات ومخططات هندسية BMKC - تصميم مواقع دمشق سوريا 963AD"
                     loading="lazy"
                     class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-                /></picture>
+                 decoding="async" width="380" height="240" /></picture>
                 <div
                   class="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition duration-300"
                 ></div>
@@ -2452,7 +2464,7 @@
                     alt="شركة ذكاء الإنجاز الذكي - حلول تقنية وبرمجية سوريا 963AD"
                     loading="lazy"
                     class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-                /></picture>
+                 decoding="async" width="380" height="240" /></picture>
                 <div
                   class="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition duration-300"
                 ></div>
@@ -2517,7 +2529,7 @@
                     alt="منصة نمو للأطفال - تصميم مواقع وتطبيقات في سوريا 963AD"
                     loading="lazy"
                     class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-                /></picture>
+                 decoding="async" width="380" height="240" /></picture>
                 <div
                   class="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition duration-300"
                 ></div>
@@ -2582,7 +2594,7 @@
                     alt="شركة الخبراء المحترفون - برمجة وتطوير مواقع دمشق 963AD"
                     loading="lazy"
                     class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-                /></picture>
+                 decoding="async" width="380" height="240" /></picture>
                 <div
                   class="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition duration-300"
                 ></div>
@@ -2647,7 +2659,7 @@
                     alt="منصة حجز تذاكر كورة تكت - برمجة تطبيقات في سوريا 963AD"
                     loading="lazy"
                     class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-                /></picture>
+                 decoding="async" width="380" height="240" /></picture>
                 <div
                   class="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition duration-300"
                 ></div>
@@ -2714,7 +2726,7 @@
                     alt="وكالة الأرجواني - خدمات التصميم البرمجة والتسويق دمشق 963AD"
                     loading="lazy"
                     class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-                /></picture>
+                 decoding="async" width="380" height="240" /></picture>
                 <div
                   class="absolute inset-0 bg-black/40 group-hover:bg-black/10 transition duration-300"
                 ></div>
@@ -3334,7 +3346,11 @@
                       <div class="flex items-center gap-2">
                         <img
                           src="./images/logo.png"
-                          alt="Purple Art Agency Logo"
+                          alt="Purple Art Agency & 963AD Logo"
+                          width="28"
+                          height="28"
+                          loading="lazy"
+                          decoding="async"
                           class="w-7 h-7 rounded-lg object-contain"
                         />
                         <div>
@@ -3774,6 +3790,22 @@
                           حجز دومين واستضافة SEO سريعة
                         </option>
                         <option
+                          value="تحسين محركات البحث (SEO) وتصدر جوجل"
+                          class="bg-zinc-900 text-white py-2"
+                          data-ar="تحسين محركات البحث (SEO) وتصدر جوجل"
+                          data-en="SEO & Google Top Ranking"
+                        >
+                          تحسين محركات البحث (SEO) وتصدر جوجل
+                        </option>
+                        <option
+                          value="تصميم شعار وهوية بصرية كاملة"
+                          class="bg-zinc-900 text-white py-2"
+                          data-ar="تصميم شعار وهوية بصرية كاملة"
+                          data-en="Logo Design & Visual Identity"
+                        >
+                          تصميم شعار وهوية بصرية كاملة
+                        </option>
+                        <option
                           value="مشروع برمجي خاص"
                           class="bg-zinc-900 text-white py-2"
                           data-ar="مشروع برمجي خاص"
@@ -3926,6 +3958,9 @@
               <a href="./seo-hosting-syria.html" class="hover:underline"
                 >استضافة وخدمات SEO</a
               >
+              <a href="./branding-logo-syria.html" class="hover:underline"
+                >تصميم الشعارات والهوية البصرية</a
+              >
             </div>
           </div>
         </div>
@@ -3940,7 +3975,7 @@
       <div
         class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-2 md:grid-cols-5 gap-10 mb-16 text-right"
       >
-        <!-- Brand statement & Squarespace logo -->
+        <!-- Brand statement & 963AD Brand Logo -->
         <div class="col-span-2 space-y-4">
           <div class="flex items-center gap-3">
             <div
@@ -4027,9 +4062,18 @@
               <a
                 href="./mobile-apps-syria.html"
                 class="hover:text-black transition"
-                data-ar="نظام الحجوزات"
-                data-en="Booking Systems"
-                >نظام الحجوزات</a
+                data-ar="برمجة تطبيقات الجوال"
+                data-en="Mobile Apps Development"
+                >برمجة تطبيقات الجوال</a
+              >
+            </li>
+            <li>
+              <a
+                href="./branding-logo-syria.html"
+                class="hover:text-black transition"
+                data-ar="تصميم الشعارات والهوية البصرية"
+                data-en="Logo & Brand Identity"
+                >تصميم الشعارات والهوية البصرية</a
               >
             </li>
           </ul>
@@ -4241,7 +4285,15 @@
 
         <!-- Image Banner -->
         <div class="h-56 relative overflow-hidden bg-zinc-900">
-          <img id="modalImg" src="" alt="" class="w-full h-full object-cover" />
+          <img
+            id="modalImg"
+            src=""
+            alt="صورة الخدمة البرمجية"
+            width="672"
+            height="224"
+            decoding="async"
+            class="w-full h-full object-cover"
+          />
           <div
             class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/40 to-transparent"
           ></div>

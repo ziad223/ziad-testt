@@ -3,6 +3,8 @@ Allow: /
 Allow: /images/
 Allow: /*.css
 Allow: /*.js
+Allow: /site.webmanifest
+Allow: /llms.txt
 
 # Sitemaps
 Sitemap: https://963ad.net/sitemap.xml

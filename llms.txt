@@ -1,0 +1,17 @@
+# 963AD — Digital Solutions, Web Design, Mobile Apps, SEO & Brand Identity in Syria
+
+> 963AD (https://963ad.net/) is a premier digital solutions, software engineering, and branding agency based in Damascus, Syria (Mezzeh Western Villas). 963AD serves as the specialized software and technical arm of the Purple Art Agency Group, serving businesses across Damascus, Aleppo, Homs, Latakia, Tartus, Hama, and the wider Arab region.
+
+## Core Services in Syria
+- [Web Design & Corporate Websites in Syria](https://963ad.net/web-design-syria.html): Custom responsive websites (Next.js, React, Laravel, WordPress), Arabic/English RTL/LTR support, Core Web Vitals optimization, free domain & cloud hosting.
+- [Mobile App Development (Android & iOS) in Syria](https://963ad.net/mobile-apps-syria.html): Cross-platform Flutter & React Native applications, delivery apps, medical booking apps, e-commerce apps, Google Play & Apple App Store publishing.
+- [SEO Services & Cloud Hosting in Syria](https://963ad.net/seo-hosting-syria.html): Technical SEO, Arabic keyword targeting for Syria & MENA, Schema.org structured data, XML sitemaps, page speed optimization, SSL certificates, and high-uptime cloud servers.
+- [Logo Design & Complete Brand Identity in Syria](https://963ad.net/branding-logo-syria.html): Professional logo design (Arabic & English typography, geometric & symbolic marks), full corporate brand guidelines, packaging, stationery, and social media visual identity systems.
+- [E-Commerce Store Development in Syria](https://963ad.net/ecommerce-syria.html): Online stores supporting Cash on Delivery (COD) across Syrian governorates, Syrian payment integrations (Syriatel Cash, MTN Cash, BBSF Bank, Al-Baraka Bank), inventory management, and shipping tracking.
+
+## Location & Official Contact
+- Website: https://963ad.net/
+- Address: Syria, Damascus, Mezzeh Western Villas (دمشق، المزة فيلات غربية)
+- Phone / WhatsApp: +963 994 524 330
+- Email: hello@963ad.net
+- Official Group Client Portal App: https://play.google.com/store/apps/details?id=com.purpleagency.app

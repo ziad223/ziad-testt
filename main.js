@@ -335,7 +335,6 @@
 
     document.getElementById('legalModal')?.addEventListener('click', (e) => {
       if (e.target.id === 'legalModal') closeLegalModal();
-        closeArticleModal();
     });
 
     
@@ -440,6 +439,51 @@
             </p>
           </div>
         `
+      },
+      branding: {
+        badge: 'تصميم شعار وهوية بصرية',
+        readTime: 'قراءة: 4 دقائق',
+        title: 'تصميم الشعارات والهوية البصرية للشركات في سوريا 2026: أسرار بناء براند لا يُنسى',
+        waMessage: 'مرحباً شركة 963AD، أرغب في تصميم شعار احترافي وهوية بصرية كاملة لشركتي.',
+        body: `
+          <p class="text-base text-gray-200 leading-relaxed font-bold">
+            الشعار (Logo) هو الانطباع الأول الذي يرسخ في ذهن عميلك خلال 3 ثوانٍ فقط. الهوية البصرية المدروسة ترفع قيمة علامتك التجارية وتميزك فوراً عن جميع المنافسين في السوق السوري والعربي.
+          </p>
+          <div class="space-y-4 pt-2">
+            <h4 class="text-lg font-bold text-rose-400">1. ماذا تشمل باقة تصميم الشعار والهوية البصرية في 963AD؟</h4>
+            <ul class="space-y-2 list-disc list-inside text-gray-300">
+              <li><strong>تصميم شعار احترافي فريد (Logo Design):</strong> أكثر من نموذج هندسي مدروس يعكس رؤية شركتك ويعمل بدقة على الشاشات والمطبوعات.</li>
+              <li><strong>دليل الهوية البصرية الكامل (Brand Guidelines):</strong> تحديد باليت الألوان المعتمدة، الخطوط العربية والإنجليزية الرسمية، وقواعد الاستخدام.</li>
+              <li><strong>المطبوعات وبروفايل الشركة:</strong> بطاقات العمل (Business Cards)، الأوراق الرسمية، الأظرف، الفولدرات، وبروفايل تعريفي احترافي PDF.</li>
+              <li><strong>قوالب السوشيال ميديا والتغليف:</strong> تصاميم متناسقة لحسابات التواصل الاجتماعي وتغليف المنتجات (Packaging).</li>
+              <li><strong>تسليم كافة الملفات المفتوحة المصدر:</strong> صيغ AI, SVG, EPS, PDF, PNG عالية الدقة جاهزة للطباعة والويب.</li>
+            </ul>
+            <h4 class="text-lg font-bold text-rose-400">2. تكامل الهوية مع الموقع الإلكتروني وتطبيق الجوال:</h4>
+            <p>
+              ميزتنا الكبرى في 963AD أننا ندمج هويتك البصرية الجديدة مباشرة في تصميم موقعك الإلكتروني ومتجرك وتطبيقك على الموبايل لتظهر علامتك التجارية بصورة متكاملة وموثوقة أمام عملائك.
+            </p>
+          </div>
+        `
+      },
+      hosting_speed: {
+        badge: 'الاستضافة السحابية والأمان',
+        readTime: 'قراءة: 4 دقائق',
+        title: 'استضافة المواقع السحابية وحجز النطاقات في سوريا 2026: سرعة فائقة وحماية SSL',
+        waMessage: 'مرحباً شركة 963AD، أرغب في حجز دومين واستضافة سحابية سريعة وآمنة لموقعي.',
+        body: `
+          <p class="text-base text-gray-200 leading-relaxed font-bold">
+            السيرفر السريع هو العمود الفقري لنجاح أي موقع إلكتروني وتصدره في جوجل. الاستضافة البطيئة ترفع معدل ارتداد الزوار وتُضعف ترتيبك في محركات البحث.
+          </p>
+          <div class="space-y-4 pt-2">
+            <h4 class="text-lg font-bold text-cyan-400">1. مميزات الاستضافة السحابية من 963AD:</h4>
+            <ul class="space-y-2 list-disc list-inside text-gray-300">
+              <li><strong>معالجات NVMe فائقة السرعة:</strong> فتح فوري لصفحات الموقع حتى مع سرعات الإنترنت المتفاوتة في سوريا.</li>
+              <li><strong>استقرار تشغيل 99.9% Uptime:</strong> بقاء موقعك ومتجرك متصلاً بالإنترنت دون توقف على مدار الساعة.</li>
+              <li><strong>حماية SSL مجانية وجدار ناري (WAF):</strong> تشفير كامل للبيانات وحماية ضد هجمات حجب الخدمة DDoS.</li>
+              <li><strong>بريد إلكتروني رسمي باسم شركتك:</strong> حسابات احترافية مثل name@yourcompany.com مع نسخ احتياطي يومي آلي.</li>
+            </ul>
+          </div>
+        `
       }
     };
 
@@ -475,6 +519,7 @@
       if (e.key === 'Escape') {
         closeServiceModal();
         closeLegalModal();
+        closeArticleModal();
         if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
           mobileMenu.classList.add('hidden');
           mobileMenuBtn?.setAttribute('aria-expanded', 'false');

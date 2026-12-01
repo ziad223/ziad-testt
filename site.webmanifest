@@ -1,0 +1,26 @@
+{
+  "name": "963AD — أفضل شركة تصميم مواقع وتطبيقات وتصميم شعارات وSEO في سوريا",
+  "short_name": "963AD",
+  "description": "شركة 963AD الرائدة في سوريا ودمشق لتصميم المواقع الإلكترونية، برمجة تطبيقات الجوال، تحسين محركات البحث SEO، تصميم الشعارات والهوية البصرية، وإنشاء المتاجر الإلكترونية.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "dir": "rtl",
+  "lang": "ar-SY",
+  "icons": [
+    {
+      "src": "./images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

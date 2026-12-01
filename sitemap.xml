@@ -1,23 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://963ad.net/</loc>
-    <lastmod>2026-11-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SY" href="https://963ad.net/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://963ad.net/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://963ad.net/" />
+    <lastmod>2026-12-01</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
-      <image:loc>https://963ad.net/images/logo.png</image:loc>
-      <image:title>963AD Logo - أفضل شركة تصميم مواقع وبرمجة تطبيقات في سوريا ودمشق</image:title>
+      <image:loc>https://963ad.net/images/og-cover.jpg</image:loc>
+      <image:title>963AD - أفضل شركة تصميم مواقع وتطبيقات وتصميم شعارات وSEO في سوريا</image:title>
     </image:image>
     <image:image>
-      <image:loc>https://963ad.net/images/hero-bg.jpg</image:loc>
-      <image:title>963AD Digital Solutions Agency Damascus Syria</image:title>
+      <image:loc>https://963ad.net/images/logo.png</image:loc>
+      <image:title>شعار شركة 963AD للحلول الرقمية في سوريا ودمشق</image:title>
     </image:image>
   </url>
   <url>
     <loc>https://963ad.net/web-design-syria.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SY" href="https://963ad.net/web-design-syria.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://963ad.net/web-design-syria.html" />
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -26,18 +32,10 @@
     </image:image>
   </url>
   <url>
-    <loc>https://963ad.net/ecommerce-syria.html</loc>
-    <lastmod>2026-11-09</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-    <image:image>
-      <image:loc>https://963ad.net/images/project-10.png</image:loc>
-      <image:title>تصميم متاجر إلكترونية احترافية في سوريا ودمشق - 963AD</image:title>
-    </image:image>
-  </url>
-  <url>
     <loc>https://963ad.net/mobile-apps-syria.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SY" href="https://963ad.net/mobile-apps-syria.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://963ad.net/mobile-apps-syria.html" />
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -47,12 +45,38 @@
   </url>
   <url>
     <loc>https://963ad.net/seo-hosting-syria.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <xhtml:link rel="alternate" hreflang="ar-SY" href="https://963ad.net/seo-hosting-syria.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://963ad.net/seo-hosting-syria.html" />
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://963ad.net/images/project-9.png</image:loc>
-      <image:title>استضافة مواقع سريعة وخدمات SEO في سوريا ودمشق - 963AD</image:title>
+      <image:title>استضافة مواقع سريعة وخدمات SEO وتصدر جوجل في سوريا ودمشق - 963AD</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://963ad.net/branding-logo-syria.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar-SY" href="https://963ad.net/branding-logo-syria.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://963ad.net/branding-logo-syria.html" />
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://963ad.net/images/og-cover.jpg</image:loc>
+      <image:title>تصميم شعار وهوية بصرية احترافية للشركات في سوريا ودمشق - 963AD</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://963ad.net/ecommerce-syria.html</loc>
+    <xhtml:link rel="alternate" hreflang="ar-SY" href="https://963ad.net/ecommerce-syria.html" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://963ad.net/ecommerce-syria.html" />
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://963ad.net/images/project-10.png</image:loc>
+      <image:title>تصميم متاجر إلكترونية احترافية في سوريا ودمشق - 963AD</image:title>
     </image:image>
   </url>
 </urlset>
